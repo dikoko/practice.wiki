@@ -42,4 +42,10 @@ If there are more than one solutions, return the lexicographically smaller solut
 Give a function that takes an unsigned integer and returns the number of 1 bits. <br>
 _e.g. 11 (0b1011) -> 3_
 
+### 1-11. Binary Representation
+Given a positive integer N, <br>
+find the number of integers which are equal or less than N,<br>
+whose binary representation doesn't have consecutive 1s. <br>
+e.g. 4 -> 4 (0, 1, 2, 4)
+
 
