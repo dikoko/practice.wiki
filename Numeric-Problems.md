@@ -87,10 +87,12 @@ For example, given n = 2, return [0,1,3,2]. Its gray code sequence is:<br>
 11 - 3<br>
 10 - 2<br>
 
-## 1-18. Factorial Trailing Zeros
+### 1-18. Factorial Trailing Zeros
 Given an integer n, return the number of trailing zeroes in n!.
 Note: Your solution should be in logarithmic time complexity.
 e.g. :<br>
 n = 5<br>
 n! = 120<br> 
 Number of trailing zeros = 1<br>
+
+ 
