@@ -6,4 +6,4 @@ The sources are mainly Python 3. I used Python because it is concise and makes m
 
 ### [Numeric Problems](https://github.com/dikoko/practice/wiki/Numeric-Problems)
 
-### Sequences
+### [Sequences](https://github.com/dikoko/practice/wiki/Sequences)
