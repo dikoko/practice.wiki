@@ -14,6 +14,6 @@ e.g<br>
 
 ### 2-3. Maxsum Subarray
 Given an array of n numbers, give an algorithm for finding a contiguous subsequence A(i)...A(j) for which the sum of elements is maximum. <br>
-e.g. [-2, 11, -4, 13, -5, 2] -> 20 <br>
- [1, -3, 4, -2, -1, 6] -> 7 <br>
+e.g. [-2, 11, -4, 13, -5, 2] -> 20 [11, -4, 13] <br>
+ [1, -3, 4, -2, -1, 6] -> 7 [4, -2, -1, 6] <br>
  
