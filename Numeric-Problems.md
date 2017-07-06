@@ -60,3 +60,10 @@ _e.g. [-6, -4, 1, 2, 3 ,5] → [1, 4, 9, 16, 25, 36]_
 ### 1-14 K-th Largest Value
 Given an unsorted array, Find the k-th largest number from the array.<br>
 _e.g. [4, 2, 5, 3, 9, 1] / 0 → 9_
+
+### 1-15 Reverse Bits
+Reverse bits of a 32 bit unsigned integer.<br>
+e.g. x = 3, <br>
+00000000000000000000000000000011 <br>
+→ 11000000000000000000000000000000 (3221225472)
+
