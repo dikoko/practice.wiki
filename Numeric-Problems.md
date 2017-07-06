@@ -19,7 +19,24 @@ _e.g. N = 30 -> 4 (3, 13, 23, 30)_
 
 ### 1-06. N-th Number with the Removal of Digit 9
 Find the N-th number without considering any number containing digit 9 like 9, 19, 29, 91, 92, ...
-e.g. new_number(8) = 8, new_number(9) = 10
+_e.g. new_number(8) = 8, new_number(9) = 10_
+
+### 1-07. Power Form
+Given a positive integer which fits in a 32bit signed integer,<br>
+Find if it can be expressed as A^P where P > 1 and A > 0. (A and P are both integers)<br>
+_e.g. 2562890625 → True, 15^8_
+
+### 1-08. Stepping Number
+Given both positive integer M and N (M < N), find all stepping numbers in range M to N. <br>
+A number is called a stepping number if the adjacent digits have a only one difference.
+_e.g. 234 or 232 is a stepping number but 346 is not a stepping number._
+
+### 1-09. Goldbach Conjecture
+Given an even number which is greater than 2, <br>
+find 2 prime numbers whose sum will be equal to the even number.
+The solution will always exists according to the Goldbach's conjecture.
+_e.g. 4 → [2, 2]_ <br>
+If there are more than one solutions, return the lexicographically smaller solution. If [a, b] is one solution with a <= b, and [c,d] is another solution with c <= d, then [a, b] < [c, d] If a < c OR a==c AND b < d. 
 
 
 
