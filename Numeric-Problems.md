@@ -50,13 +50,13 @@ _e.g. 4 -> 4 (0, 1, 2, 4)_
 
 ### 1-12. Check Fibonacci
 Given an array, Find a subset array with Fibonacci numbers. <br>
-_e.g. [4,2,8,5,20,1,40,13,23] → [2,5,1,8,13] _
+_e.g. [4,2,8,5,20,1,40,13,23] → [2,5,1,8,13]_
 
 ### 1-13 Sorted Squares
 Given a sorted array of integers (including negatives), <br>
-return a sorted array of squares of those integers.
+return a sorted array of squares of those integers. <br>
 _e.g. [-6, -4, 1, 2, 3 ,5] → [1, 4, 9, 16, 25, 36]_
 
 ### 1-14 K-th Largest Value
-Given an unsorted array, Find the k-th largest number from the array.
-e.g. [4, 2, 5, 3, 9, 1] / 0 → 9
+Given an unsorted array, Find the k-th largest number from the array.<br>
+_e.g. [4, 2, 5, 3, 9, 1] / 0 → 9_
