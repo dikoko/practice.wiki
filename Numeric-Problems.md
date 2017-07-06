@@ -38,5 +38,8 @@ The solution will always exists according to the Goldbach's conjecture.
 _e.g. 4 → [2, 2]_ <br>
 If there are more than one solutions, return the lexicographically smaller solution. If [a, b] is one solution with a <= b, and [c,d] is another solution with c <= d, then [a, b] < [c, d] If a < c OR a==c AND b < d. 
 
+### 1-10. Number of 1 Bits
+Give a function that takes an unsigned integer and returns the number of 1 bits. <br>
+_e.g. 11 (0b1011) -> 3_
 
 
