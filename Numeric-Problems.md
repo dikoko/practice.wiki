@@ -52,18 +52,45 @@ _e.g. 4 -> 4 (0, 1, 2, 4)_
 Given an array, Find a subset array with Fibonacci numbers. <br>
 _e.g. [4,2,8,5,20,1,40,13,23] → [2,5,1,8,13]_
 
-### 1-13 Sorted Squares
+### 1-13. Sorted Squares
 Given a sorted array of integers (including negatives), <br>
 return a sorted array of squares of those integers. <br>
 _e.g. [-6, -4, 1, 2, 3 ,5] → [1, 4, 9, 16, 25, 36]_
 
-### 1-14 K-th Largest Value
+### 1-14. K-th Largest Value
 Given an unsorted array, Find the k-th largest number from the array.<br>
 _e.g. [4, 2, 5, 3, 9, 1] / 0 → 9_
 
-### 1-15 Reverse Bits
+### 1-15. Reverse Bits
 Reverse bits of a 32 bit unsigned integer.<br>
 e.g. x = 3, <br>
 00000000000000000000000000000011 <br>
 → 11000000000000000000000000000000 (3221225472)
 
+### 1-16. Version Numbers
+Compare two version numbers version1 and version2. <br>
+If version1 > version2 return 1, <br>
+If version1 < version2 return -1, <br>
+otherwise return 0. <br>
+You may assume that the version strings are non-empty and contain only digits and the . character.
+The . character does not represent a decimal point and is used to separate number sequences.
+e.g.
+0.1 < 1.1 < 1.2 < 1.13 < 1.13.4
+1.0 == 1
+
+### 1-17. Graycode
+The gray code is a binary numeral system where two successive values differ in only one bit.
+Given a non-negative integer n representing the total number of bits in the code, print the sequence of gray code. A gray code sequence must begin with 0.<br>
+For example, given n = 2, return [0,1,3,2]. Its gray code sequence is:<br>
+00 - 0<br>
+01 - 1<br>
+11 - 3<br>
+10 - 2<br>
+
+## 1-18. Factorial Trailing Zeros
+Given an integer n, return the number of trailing zeroes in n!.
+Note: Your solution should be in logarithmic time complexity.
+e.g. :<br>
+n = 5<br>
+n! = 120<br> 
+Number of trailing zeros = 1<br>
