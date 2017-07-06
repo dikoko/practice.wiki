@@ -11,4 +11,9 @@ find the maximum profit that can be made with K buy-sell transactions.<br>
 If no profit can be made return 0. <br>
 e.g<br>
 [20, 50, 70, 10, 40, 30, 10, 30] K=3
+
+### 2-3. Maxsum Subarray
+Given an array of n numbers, give an algorithm for finding a contiguous subsequence A(i)...A(j) for which the sum of elements is maximum. <br>
+e.g. [-2, 11, -4, 13, -5, 2] -> 20 <br>
+ [1, -3, 4, -2, -1, 6] -> 7 <br>
  
