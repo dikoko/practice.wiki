@@ -4,6 +4,6 @@ Because I have not a little blank period as a software engineer, I'm going to re
 
 The sources are mainly Python 3. I used Python because it is concise and makes me concentrate on the algorithm itself. I'm going to add Swift version some time later because I want to study Swift also.
 
-### 1. Numeric Problems
+### [Numeric Problems](https://github.com/dikoko/practice/wiki/Numeric-Problems)
 
 ### 2. Sequences
