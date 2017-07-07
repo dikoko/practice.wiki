@@ -168,4 +168,14 @@ find if there exists 2 indices i and j such that A[i] - A[j] = k, i != j.<br>
 e.g.<br>
 A : [1 5 3] / k : 2 --> True
 
+### 2-26. Transform an Array
+Given an array of elements, convert it into an array such that A < B > C < D >E < F <br>
+e.g. [1, 3, 2, 5, 4, 6]
+
+### 2-27. Longest substring of the same half sums
+Find length of longest substring of a given string of digits, <br>
+such that sum of digits in the first half and second half of the substring is same.<br>
+e.g. “142124” -> 6, “9430723” -> 4
+
+
 
