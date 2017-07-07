@@ -154,6 +154,18 @@ Note that even though we want you to return the new length, make sure to change 
 e.g.<br>
 [1,1,1,2] -> 3, [1,1,2]
 
+### 2-24. Diff K
+Given an array A of sorted integers and another non negative integer k, <br>
+find if there exists 2 indices i and j such that A[i] - A[j] = k, i != j.<br>
+e.g.<br>
+A : [1 3 5] / k : 4 --> True<br>
+Try doing this in less than linear space complexity.
 
+
+### 2-25. Diff K 2
+Given an array A of integers and another non negative integer k, <br>
+find if there exists 2 indices i and j such that A[i] - A[j] = k, i != j.<br>
+e.g.<br>
+A : [1 5 3] / k : 2 --> True
 
 
