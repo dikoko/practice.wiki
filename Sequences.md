@@ -370,4 +370,17 @@ Expected Output = [“AD”, “AE”, “AF”, “BD”, “BE”, “BF”, �
 ### 2-45. Dearangement
 A "derangement" of a sequence is a permutation where no element appears in its original position. For example ECABD is a derangement of ABCDE, given a string, may contain duplicate char, please out put all the derangement 
 
+### 2-46. Character Encoding
+Given: <br>
+a encoded to 1 <br>
+b encoded to 2 <br>
+.... <br>
+z encoded to 26 <br>
+<br>
+You can translate a number to a string: <br>
+'123' can be translated to 'abc' <br>
+but also can be translated to 'aw','lc' which gives 3 total translations <br>
+'12' can be translated to 'ab' and 'l' -> 2 translations <br>
+<br>
+Write a function to get the number of valid combinations from a number like '123123123'<br>
 
