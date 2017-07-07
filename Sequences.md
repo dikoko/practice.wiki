@@ -192,6 +192,12 @@ n = 5, Diamond shape is as follows:<br>
 Given an array of positive integers, all numbers occur an even number of times except one number which occurs an odd number of times. Find the number O(n) time & constant space.<br>
 e.g. [1, 2, 3, 2, 3, 1, 3] -> 3
 
+### 2-30. Alternative Sort
+Given an unsorted array, sort it in such a way that the first 
+element is the largest value, the second element is the smallest, 
+the third element is the second largest element and so on. <br>
+[2, 4, 3, 5, 1] -> [5, 1, 4, 2, 3] <br>
+Can you do it without using extra space?
 
 
 
