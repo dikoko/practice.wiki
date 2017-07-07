@@ -384,3 +384,14 @@ but also can be translated to 'aw','lc' which gives 3 total translations <br>
 <br>
 Write a function to get the number of valid combinations from a number like '123123123'<br>
 
+### 2-47. Calculator
+You have a string of numbers, i.e. 123. You can insert a + or - sign in front of every number, or you can leave it empty. Find all of the different possibilities, make the calculation and return the sum. <br>
+e.g.<br>
++1+2+3 = 6 <br>
++12+3 = 15 <br>
++123 = 123 <br>
++1+23 = 24 <br>
+... <br>
+-1-2-3 = 6 <br>
+... <br>
+Return the sum of all the results.<br>
