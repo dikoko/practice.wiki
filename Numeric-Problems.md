@@ -95,4 +95,31 @@ n = 5<br>
 n! = 120<br> 
 Number of trailing zeros = 1<br>
 
+### 1-19. Excel Number
+Given a positive integer, return its corresponding column title as appear in an Excel sheet.<br>
+e.g:
+    1 -> A<br>
+    2 -> B<br>
+    3 -> C<br>
+    ...<br>
+    26 -> Z<br>
+    27 -> AA<br>
+    28 -> AB<br>
+    980089 -> BCSUS<br>
+
+
+### 1-20. Excel Number 2
+Given a column title as appears in an Excel sheet, return its corresponding column number.<br>
+e.g.:<br>
+    A -> 1<br>
+    B -> 2<br>
+    C -> 3<br>
+    ...<br>
+    Z -> 26<br>
+    AA -> 27<br>
+    AB -> 28<br>
+    ...<br>
+    BCSUS → 980089<br>
+
+
  
