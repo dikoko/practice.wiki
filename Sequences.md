@@ -92,6 +92,15 @@ e.g. [0, 1, 1, 0, 1, 2, 1, 2, 0, 0, 0, 1] -> [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2
 Given an array of 2n integers in the following format a1 a2 a3 … an b1 b2 b3... bn. <br>
 Shuffle the array to a1 b1 a2 b2 a3 b3 … an bn without any extra memory.
 
+### 2-17. Find Duplicates (Negation)
+Given an array of n elements which contains elements from 0 to n-1, 
+with any of these numbers appearing any number of times. 
+Find these repeating numbers in O(n) and using only constant memory space. 
+Try to do it in one pass. <br>
+e.g <br>
+[4, 2, 0, 5, 2, 0, 1] -> [0, 2] <br>
+[1, 2, 3, 0, 0, 1, 3, 6, 6,6] -> [0, 1, 3, 6]<br>
+
 
 
 
