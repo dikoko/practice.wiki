@@ -120,6 +120,24 @@ e.g.:<br>
 A = 3, B = 4<br>
 Your algorithm should run in O(n) time and use constant space.
 
+### 2-20. Rearrange the Array
+Gives an array of unsorted int (may have negative number), 
+rearrange the array such that the num at the odd index 
+is greater than the num at the even index. <br>
+e.g. <br>
+giving 5, 2, 3, 4, 1, one of the expected result is 1,4,2,5,3, <br>
+please solve it in o(n) time, where n is the length of the array <br>
+
+
+### 2-21. Remove Element
+Given an array and a value, 
+remove all the instances of that value in the array. 
+Also return the number of elements left in the array after the operation.
+It does not matter what is left beyond the expected length.<br>
+e.g:<br>
+[4, 1, 1, 2, 1, 3] and value is 1, -> [4, 2, 3]<br>
+Try to do it in less than linear additional space complexity.
+
 
 
 
