@@ -17,3 +17,11 @@ Given an array of n numbers, give an algorithm for finding a contiguous subseque
 e.g. [-2, 11, -4, 13, -5, 2] -> 20 [11, -4, 13] <br>
  [1, -3, 4, -2, -1, 6] -> 7 [4, -2, -1, 6] <br>
  
+### 2-4. Maxsum Subarray K
+For a given array, find the subarray (containing at least k number) which has the largest sum.<br>
+e.g.: <br>
+nums1 =  [-4, -2, 1, -3], k = 2 --> -1 [-2, 1] <br>
+nums2 =  [1, 1, 1, 1, 1, 1], k = 3 --> 6 [1, 1, 1, 1, 1, 1] <br>
+Try to do it in O(n) time <br>
+
+
