@@ -353,3 +353,21 @@ input = [(1,4), (6,8), (2,4), (7,9), (10, 15)]
 - combination k
 - repetitive combination k
 
+### 2-32. Digit-Letter Replace
+Given a mapping from digits to list of letters and a string of digits of arbitrary length determine all possible ways to replace the digits with letters. 
+```
+Input Mapping = { 
+'1' → ['A', 'B', 'C'], 
+'2' → ['D', 'E', 'F'], 
+... 
+} 
+
+Avg length of map values - N 
+Input String = “12” - K 
+Expected Output = [“AD”, “AE”, “AF”, “BD”, “BE”, “BF”, “CD”, “CE”, “CF”]
+```
+
+### 2-33. Dearangement
+A "derangement" of a sequence is a permutation where no element appears in its original position. For example ECABD is a derangement of ABCDE, given a string, may contain duplicate char, please out put all the derangement 
+
+
