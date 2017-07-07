@@ -24,4 +24,15 @@ nums1 =  [-4, -2, 1, -3], k = 2 --> -1 [-2, 1] <br>
 nums2 =  [1, 1, 1, 1, 1, 1], k = 3 --> 6 [1, 1, 1, 1, 1, 1] <br>
 Try to do it in O(n) time <br>
 
+### 2-5. Nonnegative Subarray Sum
+Given an array of 'nonnegative' integers and an integer T,
+find whether there is a ‘continuous sequence’ of the array that sums up to exactly T. <br> 
+e.g.)<br> 
+[23, 5, 4, 7, 2, 11], 20 => [7, 2, 11]<br> 
+[1, 3, 5, 23, 2], 8 => [3, 5]<br> 
+
+
+
+
+
 
