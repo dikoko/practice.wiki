@@ -43,6 +43,11 @@ Returns a list of subset numbers<br>
 e.g. [3, 2, 7, 1] / T=6, K=3 / [1, 2, 3]<br>
 e.g. [-3, 2, -1, 4, 5, 3, 7] / T=3, K=3 / [4, 2, -3], [7,-1,-3]<br>
 
+### 2-8. Multi Subset Sum to 0
+Determine if any 3 integers in an array sum to 0.<br>
+Note: The following situation assumes that repetitions <br>
+(i.e. can choose the same array element more than once. so the array [-5,1,10] contains a zero sum (-5-5+10) and so does [0] (0+0+0) )
+
 
 
 
