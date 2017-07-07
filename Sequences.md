@@ -300,7 +300,8 @@ Note: You may not slant the container.
 e.g.
 Input : [1, 5, 4, 3]
 Output : 6
-Explanation : 5 and 3 are distance 2 apart. So size of the base = 2. Height of container = min(5, 3) = 3. 
+5 and 3 are distance 2 apart. So size of the base = 2. 
+Height of container = min(5, 3) = 3. 
 So total area = 3 * 2 = 6
 ```
 
@@ -312,7 +313,6 @@ Note : 0 represents the bulb is off and 1 represents the bulb is on.
 e.g:
 Input : [0 1 0 1]
 Return : 4
-Explanation :
 	press switch 0 : [1 0 1 0]
 	press switch 1 : [1 1 0 1]
 	press switch 2 : [1 1 1 0]
