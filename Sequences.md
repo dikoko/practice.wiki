@@ -415,7 +415,7 @@ Given “25525511135”,
 (Make sure the returned strings are sorted in order)
 ```
 
-### 2-50. Colorful Number  [1]
+### 2-50. Colorful Number
 Given Number N find if its COLORFUL number or not.<br>
 COLORFUL number:
 A number can be broken into different contiguous sub-subsequence parts. 
