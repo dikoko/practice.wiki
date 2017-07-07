@@ -225,3 +225,20 @@ Each cell value means the number of steps you can jump. Find the minimum number 
 e.g. nums = [2, 3, 1, 1, 2, 4, 2, 0, 1, 1] → 4 steps : 0, 1, 4, 5, 9
 
 
+### 2-35. Coin Game
+There are N coins (Assume N is even) in a line. Two players take turns to take a coin from one of the ends of the line until there are no more coins left. The player with the larger amount of money wins. Assume that you go first.<br>
+Write a program which computes the maximum amount of money you can win.<br>
+```
+e.g.
+suppose that there are 4 coins which have value
+1 2 3 4
+now you are first so you pick 4
+then in next term
+next person picks 3 then
+you pick 2 and
+then next person picks 1
+so total of your money is 4 + 2 = 6
+next/opposite person will get 1 + 3 = 4
+so maximum amount of value you can get is 6
+```
+
