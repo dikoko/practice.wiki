@@ -48,6 +48,19 @@ Determine if any 3 integers in an array sum to 0.<br>
 Note: The following situation assumes that repetitions <br>
 (i.e. can choose the same array element more than once. so the array [-5,1,10] contains a zero sum (-5-5+10) and so does [0] (0+0+0) )
 
+### 2-9. Subset 2 Sum
+Given an array of n elements. Find two elements in the array such that their sum is equal to given T<br>
+[3, 2, 7, 1, 4], 7<br>
+
+### 2-10. Subset2 Sum Close to Zero
+Given an array with both positive and negative numbers, find the two elements such that their sum is closest to zero. <br>
+i.e. [1, 60, -10, 70, -80, 85] => -80, 85<br>
+
+### 2-11. Subset 3 Sum
+Given an array of n elements. Find three elements in the array such that their sum is equal to given element T?<br>
+[3, 2, 7, 1, 4] / 10 → [2,7,1]<br>
+[1, 2, 3, 4]  / 10 -> False<br>
+
 
 
 
