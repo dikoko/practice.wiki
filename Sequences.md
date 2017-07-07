@@ -414,3 +414,22 @@ Given “25525511135”,
 -> [“255.255.11.135”, “255.255.111.35”]. 
 (Make sure the returned strings are sorted in order)
 ```
+
+### 2-50. Colorful Number  [1]
+Given Number N find if its COLORFUL number or not.<br>
+COLORFUL number:
+A number can be broken into different contiguous sub-subsequence parts. 
+Suppose, a number 3245 can be broken into parts like 3 2 4 5 32 24 45 324 245 3245. 
+And this number is a COLORFUL number, 
+since product of every digit of a contiguous subsequence is different
+```
+e.g.
+N = 23
+2 3 23
+2 -> 2
+3 -> 3
+23 -> 6
+this number is a COLORFUL number since product of every digit of a sub-sequence are different. 
+Output : True
+```
+
