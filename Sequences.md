@@ -345,3 +345,11 @@ input = [(4,6), (1,2)]
 input = [(1,4), (6,8), (2,4), (7,9), (10, 15)]
 > 11
 ```
+
+### 2-43. With a given string,<br>
+- permutations of all characters : e.g. abc => abc, bac, acb, cab, bca, cba (anagrams)
+- permutation k
+- repetitive permutation k
+- combination k
+- repetitive combination k
+
