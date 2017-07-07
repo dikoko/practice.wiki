@@ -138,6 +138,21 @@ e.g:<br>
 [4, 1, 1, 2, 1, 3] and value is 1, -> [4, 2, 3]<br>
 Try to do it in less than linear additional space complexity.
 
+### 2-22. Remove Duplicates
+Remove duplicates from Sorted Array.
+Given a sorted array, remove the duplicates in place such that each element appears only once and return the new length.<br>
+Note that even though we want you to return the new length, make sure to change the original array as well in place.<br>
+Do not allocate extra space for another array, you must do this in place with constant memory.<br>
+e.g:<br> 
+[1,1,2] -> 2, [1,2]
+
+
+### 2-23. Remove Duplicates from Sorted Array 2
+Given a sorted array, remove the duplicates in place such that each element can appear at most twice and return the new length.<br>
+Do not allocate extra space for another array, you must do this in place with constant memory.<br>
+Note that even though we want you to return the new length, make sure to change the original array as well in place.<br>
+e.g.<br>
+[1,1,1,2] -> 3, [1,1,2]
 
 
 
