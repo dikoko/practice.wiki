@@ -61,6 +61,10 @@ Given an array of n elements. Find three elements in the array such that their s
 [3, 2, 7, 1, 4] / 10 → [2,7,1]<br>
 [1, 2, 3, 4]  / 10 -> False<br>
 
+### 2-12. Maximum Index Difference
+Given an array A[ ], find the maximum j - i such that A[j] > A[i]. <br>
+e.g. [34, 8, 10, 3, 2, 80, 30, 33, 1] -> 6 (j = 7, i = 1)
+
 
 
 
