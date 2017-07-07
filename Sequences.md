@@ -101,6 +101,24 @@ e.g <br>
 [4, 2, 0, 5, 2, 0, 1] -> [0, 2] <br>
 [1, 2, 3, 0, 0, 1, 3, 6, 6,6] -> [0, 1, 3, 6]<br>
 
+### 2-18. Missing Positive
+Given an unsorted integer array, find the first missing positive integer.<br>
+e.g.:<br>
+[1,2,0] -> 3,<br>
+[3,4,-1,1] -> 2,<br>
+[-8, -7, -6] -> 1
+
+### 2-19. Find Duplicates and Missing
+You are given a read only array of n integers from 1 to n.
+Each integer appears exactly once except A which appears twice and B which is missing.
+Return A and B.<br>
+Note: Your algorithm should have a linear runtime complexity. <br>
+Could you implement it without using extra memory?<br>
+Note that in your output A should precede B.<br>
+e.g.:<br>
+[3 1 2 5 3] -> [3, 4] <br>
+A = 3, B = 4<br>
+Your algorithm should run in O(n) time and use constant space.
 
 
 
