@@ -318,3 +318,16 @@ Return : 4
 	press switch 2 : [1 1 1 0]
 	press switch 3 : [1 1 1 1]
 ```
+
+### 2-41. Minimal Task Sequence
+Given a task sequence tasks such as ABBABBC, and an integer k, which is the cool down time between two same tasks. Assume the execution for each individual task is 1 unit. 
+rearrange the task sequence such that the execution time is minimal. 
+```
+e.g. 
+S = AAABBBCCC, K = 3 
+Result: ABC_ABC_ABC (all 'A's are 3 distance apart, similarly with B's and C's), thus return 11 
+S = AAABC, K=2 
+Result: ABCA__A, thus return 7 
+S = AAADBBCC, K = 2: 
+Result: ABCABCDA, thus return 8 
+```
