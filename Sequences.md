@@ -208,4 +208,20 @@ Print the resulting arrays.<br>
 [1,90, 50, 30, 5, 3, 2, 1 ], → [1,90][50,30,5,3,2,1]<br>
 [1, 50, 900, 1000 ] → none 
 
+### 2-32. Longest Increasing Subsequence
+Given an array find longest increasing subsequence in this array.<br>
+e.g.<br>
+[3, 4, -1, 0, 6, 2, 3] → [3, 4, -1, 0, 6, 2, 3]   size 4 <br>
+[2, 5, 1, 8, 3] → [2, 5, 1, 8, 3]  size 3<br>
+
+
+### 2-33. Longest Bitonic Subsequence
+Find longest bitonic subsequence in given array. Bitonic subsequence first increases then decreases.<br>
+nums = [2, -1, 4, 3, 5, -1, 3, 2] → longest bitonic subsequence: 2, 3, 5, 3, 2 → 5<br>
+
+
+### 2-34. Minimum Jump to Reach End [1]
+Each cell value means the number of steps you can jump. Find the minimum number of steps to reach end.
+e.g. nums = [2, 3, 1, 1, 2, 4, 2, 0, 1, 1] → 4 steps : 0, 1, 4, 5, 9
+
 
