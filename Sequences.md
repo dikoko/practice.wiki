@@ -442,7 +442,7 @@ Given n and k, return the kth permutation sequence.<br>
 <br>
 For example, given n = 3, k = 4, ans = "231"<br>
 
-### 2-63. Horses and Stables
+### 2-52. Horses and Stables
 You are given a sequence of black and white horses, and a set of K stables numbered 1 to K. You have to accommodate the horses into the stables in such a way that the following conditions are satisfied:<br>
 <br>
 You fill the horses into the stables preserving the relative order of horses. For instance, you cannot put horse 1 into stable 2 and horse 2 into stable 1. You have to preserve the ordering of the horses.
