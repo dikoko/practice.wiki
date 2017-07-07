@@ -460,3 +460,49 @@ for third choice we will get 3*0 + 0*1 = 0.
 Of the 3 choices, the third choice is the best option. 
 ```
 
+### 2-53. Weighted Meeting Plan
+Given a series of meetings, how to schedule them. 
+Cannot attend more than a meeting at the same time. 
+Goal is to find maximum weight subset of mutually non-overlap meetings.
+```
+class Meeting:
+def __init__(self):
+	self.startTime
+	self.endTime
+	self.weight
+e.g.
+M1:  (1, 2, 50) 
+M2:  (3, 5, 20)
+M3:  (6, 19, 100)
+M4:  (2, 100, 200)
+Output: The maximum profit is 250.
+```
+
+### 2-54. Diagonal Matrix
+Give a N*N square matrix, return an array of its anti-diagonals. Look at the example for more details.
+```
+Input: 	
+1 2 3
+4 5 6
+7 8 9
+Return the following :
+[ 
+  [1],
+  [2, 4],
+  [3, 5, 7],
+  [6, 8],
+  [9]
+]
+
+Input : 
+1 2
+3 4
+
+Return the following  : 
+[
+  [1],
+  [2, 3],
+  [4]
+]
+```
+
