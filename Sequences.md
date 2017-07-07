@@ -31,10 +31,18 @@ e.g.)<br>
 [23, 5, 4, 7, 2, 11], 20 => [7, 2, 11]<br> 
 [1, 3, 5, 23, 2], 8 => [3, 5]<br> 
 
-## 2-6. Nonnegative Subset Sum
+### 2-6. Nonnegative Subset Sum
 Given an array of nonnegative integers and a positive number X, 
 determine if there exists a subset of the elements of array with sum equal to X. <br>
 e.g. [3, 2, 7, 1] / 6 → True (3, 2, 1)<br>
+
+### 2-7. Subset Sum K
+Find all subsets of size K in an array that sum up to target T. The array may contains negative number.<br>
+def combination_sum(nums, T, K)<br> 
+Returns a list of subset numbers<br>
+e.g. [3, 2, 7, 1] / T=6, K=3 / [1, 2, 3]<br>
+e.g. [-3, 2, -1, 4, 5, 3, 7] / T=3, K=3 / [4, 2, -3], [7,-1,-3]<br>
+
 
 
 
