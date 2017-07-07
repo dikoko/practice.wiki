@@ -395,3 +395,22 @@ e.g.<br>
 -1-2-3 = 6 <br>
 ... <br>
 Return the sum of all the results.<br>
+
+### 2-48 Lottery Number
+Find out if the given string forms a valid lottery number. <br>
+- A valid lottery number contains 7 unique digits between 1 and 59. <br>
+e.g. <br>
+4938532894754 (True) -> 49 38 53 28 9 47 54 <br>
+1634616512 (True) -> 1 6 34 6 16 51 2 <br>
+1122334 (False) <br>
+
+### 2-49. IP Address Parsing
+Given a string containing only digits, <br>
+restore it by returning all possible valid IP address combinations.<br>
+A valid IP address must be in the form of A.B.C.D, where A,B,C and D are numbers from 0-255. The numbers cannot be 0 prefixed unless they are 0.<br>
+```
+e.g.:
+Given “25525511135”,
+-> [“255.255.11.135”, “255.255.111.35”]. 
+(Make sure the returned strings are sorted in order)
+```
