@@ -433,3 +433,13 @@ this number is a COLORFUL number since product of every digit of a sub-sequence 
 Output : True
 ```
 
+### 2-51. Permutation Sequence
+The set [1,2,3,…,n] contains a total of n! unique permutations.<br>
+By listing and labeling all of the permutations in order,<br>
+We get the following sequence (ie, for n = 3 ) :<br>
+(1)"123”, (2)"132", (3)"213", (4)"231", (5)"312", (6)"321"<br>
+Given n and k, return the kth permutation sequence.<br>
+<br>
+For example, given n = 3, k = 4, ans = "231"<br>
+
+
