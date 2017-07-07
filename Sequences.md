@@ -88,6 +88,10 @@ Given an array A[ ] consisting of 0’s, 1’s and 2’s, give a algorithm for s
 The algorithm should put all 0’s first, then all 1’s second and finally all 2’s at the end. <br>
 e.g. [0, 1, 1, 0, 1, 2, 1, 2, 0, 0, 0, 1] -> [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2]
 
+### 2-16. Shuffling an Array
+Given an array of 2n integers in the following format a1 a2 a3 … an b1 b2 b3... bn. <br>
+Shuffle the array to a1 b1 a2 b2 a3 b3 … an bn without any extra memory.
+
 
 
 
