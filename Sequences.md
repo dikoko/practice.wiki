@@ -278,4 +278,11 @@ Requirement: Find a good optimal way to get B[i]
 ```
 Note: If w > length of the array, return 1 element with the max of the array.
 
+### 2-38. Coin Change Problem
+Give an infinite supply of coins of N different denominations (values), (V1, V2, … , VN). <br>
+Find the minimum number of coins that sum up to a number S. <br>
+e.g.<br>
+- Coins = [1, 2, 5, 10, 20, 50] / S=65 → 3 (50+10+5)<br>
+- Coins = [1, 2, 5, 10, 12, 20, 50] / S=65 → 3 (50+10+5)<br>
+- Coins = [1, 5, 6, 9] / S=11 → 2 (6+5)
 
