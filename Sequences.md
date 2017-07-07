@@ -188,5 +188,10 @@ n = 5, Diamond shape is as follows:<br>
   *
 ```
 
+### 2-29. Find the Number Occurring an Odd Number of Times
+Given an array of positive integers, all numbers occur an even number of times except one number which occurs an odd number of times. Find the number O(n) time & constant space.<br>
+e.g. [1, 2, 3, 2, 3, 1, 3] -> 3
+
+
 
 
