@@ -31,6 +31,11 @@ e.g.)<br>
 [23, 5, 4, 7, 2, 11], 20 => [7, 2, 11]<br> 
 [1, 3, 5, 23, 2], 8 => [3, 5]<br> 
 
+## 2-6. Nonnegative Subset Sum
+Given an array of nonnegative integers and a positive number X, 
+determine if there exists a subset of the elements of array with sum equal to X. <br>
+e.g. [3, 2, 7, 1] / 6 → True (3, 2, 1)<br>
+
 
 
 
