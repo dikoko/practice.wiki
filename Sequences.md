@@ -242,3 +242,23 @@ next/opposite person will get 1 + 3 = 4
 so maximum amount of value you can get is 6
 ```
 
+### 2-36. Height Order
+You are given the following :
+A positive number N<br>
+Heights : A list of heights of N persons standing in a queue.<br>
+Infronts : A list of numbers corresponding to each person (P) that gives the number of persons who are taller than P and standing in front of P<br>
+You need to return list of actual order of person’s height. Consider that heights will be unique.<br>
+```
+e.g.
+Input : 
+Heights: [5, 3, 2, 6, 1, 4]
+InFronts: [0, 1, 2, 0, 3, 2]
+Output : 
+actual order is: 5 3 2 1 6 4 
+```
+So, you can see that for the person with height 5, there is no one taller than him who is in front of him, and hence Infronts has 0 for him.<br>
+For person with height 3, there is 1 person ( Height : 5 ) in front of him who is taller than him.
+You can do similar inference for other people in the list.
+
+
+
