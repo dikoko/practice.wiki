@@ -286,3 +286,35 @@ e.g.<br>
 - Coins = [1, 2, 5, 10, 12, 20, 50] / S=65 → 3 (50+10+5)<br>
 - Coins = [1, 5, 6, 9] / S=11 → 2 (6+5)
 
+### 2-39. Container
+Given n non-negative integers a1, a2, ..., an,<br>
+where each represents a point at coordinate (i, ai).<br>
+'n' vertical lines are drawn such that the two endpoints of line i is at (i, ai) and (i, 0).<br>
+<br>
+Find two lines, which together with x-axis forms a container, <br>
+such that the container contains the most water.<br>
+
+Your program should return an integer which corresponds to the maximum area of water that can be contained ( Yes, we know maximum area instead of maximum volume sounds weird. But this is 2D plane we are working with for simplicity ).<br>
+Note: You may not slant the container.
+```
+e.g.
+Input : [1, 5, 4, 3]
+Output : 6
+Explanation : 5 and 3 are distance 2 apart. So size of the base = 2. Height of container = min(5, 3) = 3. 
+So total area = 3 * 2 = 6
+```
+
+
+### 2-40. Bulbs
+N light bulbs are connected by a wire. Each bulb has a switch associated with it, however due to faulty wiring, a switch also changes the state of all the bulbs to the right of current bulb. Given an initial state of all bulbs, find the minimum number of switches you have to press to turn on all the bulbs. You can press the same switch multiple times.
+Note : 0 represents the bulb is off and 1 represents the bulb is on.
+```
+e.g:
+Input : [0 1 0 1]
+Return : 4
+Explanation :
+	press switch 0 : [1 0 1 0]
+	press switch 1 : [1 1 0 1]
+	press switch 2 : [1 1 1 0]
+	press switch 3 : [1 1 1 1]
+```
