@@ -66,6 +66,22 @@ Given an array A[ ], find the maximum j - i such that A[j] > A[i]. <br>
 e.g. [34, 8, 10, 3, 2, 80, 30, 33, 1] -> 6 (j = 7, i = 1)
 
 
+### 2-13. Pattern Generating
+Write a program to find pattern. <br>
+0: 1 <br>
+1: 11 <br>
+2: 21 <br>
+3: 1211 <br>
+4: 111221 <br>
+5: 312211 <br>
+Iterate over the previous number, and find count for same number number. Append that count before number. <br>
+e.g.,<br> 
+If input = 4, function should return 111221.
+
+
+### 2-14. Recursive Adjacent Pairs
+Given a string “ABCCBCBA”, give an algorithm for recursively removing the adjacent characters if they are the same.<br>
+e.g. ABCCBCBA -> ABBCBA -> ACBA
 
 
 
