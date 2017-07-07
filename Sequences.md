@@ -83,6 +83,12 @@ If input = 4, function should return 111221.
 Given a string “ABCCBCBA”, give an algorithm for recursively removing the adjacent characters if they are the same.<br>
 e.g. ABCCBCBA -> ABBCBA -> ACBA
 
+### 2-15. Segregate 0’s, 1’s and 2’s
+Given an array A[ ] consisting of 0’s, 1’s and 2’s, give a algorithm for sorting A[ ]. 
+The algorithm should put all 0’s first, then all 1’s second and finally all 2’s at the end. <br>
+e.g. [0, 1, 1, 0, 1, 2, 1, 2, 0, 0, 0, 1] -> [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2]
+
+
 
 
 
