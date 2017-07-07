@@ -199,5 +199,13 @@ the third element is the second largest element and so on. <br>
 [2, 4, 3, 5, 1] -> [5, 1, 4, 2, 3] <br>
 Can you do it without using extra space?
 
+### 2-31. Same Sum Split
+Given an array of integers greater than zero, 
+find if it is possible to split it in two (without reordering the elements), 
+such that the sum of the two resulting arrays is the same. 
+Print the resulting arrays.<br>
+[1,2,3,4,5,6,21], → [1,2,3,4,5,6][21] <br>
+[1,90, 50, 30, 5, 3, 2, 1 ], → [1,90][50,30,5,3,2,1]<br>
+[1, 50, 900, 1000 ] → none 
 
 
