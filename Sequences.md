@@ -180,11 +180,13 @@ e.g. “142124” -> 6, “9430723” -> 4
 ### 2-28. Print Diamond
 Given an ODD number, print diamond pattern of stars recursively.<br>
 n = 5, Diamond shape is as follows:<br>
-```  *
+```  
+  *
  ***
 *****
  ***
-  *```
+  *
+```
 
 
 
