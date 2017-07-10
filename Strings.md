@@ -17,3 +17,17 @@ e.g. <br>
 “I am a boy!”<br>
 “You! don’t mind it”  → “imoy!”
 
+### 3-3. Edit Distance
+Given two strings, return boolean True/False, if they are only one edit apart. 
+Edit can be insert/delete/update of only one character in the string. 
+Eg: <br>
+-True <br> 
+xyz,xz <br>
+xyz, xyk <br>
+xy, xyz <br>
+<br>
+-False<br> 
+xyz, xyz <br>
+xyz,xzy <br>
+x, xyz<br>
+
