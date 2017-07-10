@@ -31,3 +31,11 @@ xyz, xyz <br>
 xyz,xzy <br>
 x, xyz<br>
 
+### 3-4. String Interleaved
+String C is said to be interleaving of string A and B if it contains all the characters of A and B and the relative order of characters of both the string is preserved in C. 
+Given three string A, B and C, write a function to check if third string is the interleaving of first and second string.<br>
+e.g. <br>
+A = xyz  B = abcd  C = xabyczd  → True<br>
+A = bcc  B = bbca  C = bbcbcac → True<br>
+A = bcc  B = bbca  C = bbbbcac  → False<br>
+
