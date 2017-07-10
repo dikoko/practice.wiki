@@ -10,3 +10,10 @@ input "I wish you a merry Christmas" <br>
 output "Christmas merry a you wish I" <br>
 
 Constrains: O(1) additional memory
+
+### 3-2. Common Characters
+Write a function that takes two strings as arguments and returns a string containing only the characters found in both strings. Have them write 2 versions – one that is O(n) and one that is O(n^2).<br>
+e.g. <br>
+“I am a boy!”<br>
+“You! don’t mind it”  → “imoy!”
+
