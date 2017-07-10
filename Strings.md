@@ -5,8 +5,8 @@ You given a sentence of english words and spaces between them.
 3) no spaces at the ends of a sentence
 Reverse the string as the example.
 
-Example: 
-input "I wish you a merry Christmas" 
-output "Christmas merry a you wish I" 
+Example: <br>
+input "I wish you a merry Christmas" <br>
+output "Christmas merry a you wish I" <br>
 
 Constrains: O(1) additional memory
