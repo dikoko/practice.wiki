@@ -104,3 +104,43 @@ Output doesn’t need to maintain the ordering as in the alphabet. <br>
 e.g.:<br> 
 input = "abbcac", alphabet="abc" Output : shortest substring = "bca".
 
+### 3-13. Wild Card
+Write a basic Regex engine implementing the "." (any character) and "*" (previous rule, 0 to many). <br>
+The function receives a string (letters only, no need for escaping) and a string pattern. <br>
+It returns a bool whether the string matches the pattern. For example, the pattern "AB.*E" should match both "ABCDE" and "ABEEE".  
+
+
+### 3-14. Shortest Unique Prefix
+Find shortest unique prefix to represent each word in the list.<br>
+
+e.g.<br>
+Input: ['zebra', 'dog', 'duck', 'dove']<br>
+Output: {z, dog, du, dov}<br>
+where we can see that<br>
+zebra = z<br>
+dog = dog<br>
+duck = du<br>
+dove = dov<br>
+
+### 3-15. Zigzag Text
+The string "PAYPALISHIRING" is written in a zigzag pattern on a given number of rows like this: 
+```
+P.......A........H.......N
+..A..P....L....S....I...I....G
+....Y.........I........R
+```
+And then read line by line: PAHNAPLSIIGYIR<br>
+Write the code that will take a string and make this conversion given a number of rows:<br>
+
+convert("PAYPALISHIRING", 3) should return "PAHNAPLSIIGYIR"
+e.g.2 : <br>
+ABCD, 2 can be written as<br>
+A....C<br>
+...B....D<br>
+and hence the answer would be ACBD.<br>
+
+
+### 3-16. Longest Palindromic Subsequence
+Given a string, find longest palindromic subsequence in this string.<br>
+instr = 'agbdba' → 'abdba'
+
