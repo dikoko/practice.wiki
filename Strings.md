@@ -63,4 +63,12 @@ and lower case of each Alphabet char, keep the none Alphabet char as it is.<br>
 example1 s = "ab", return: "Ab", "ab", "aB", "AB"<br>
 example2 s = "a1b", return: "A1b", "a1b", "a1B", "A1B"<br>
 
+### 3-8. Grouping with Substring
+Group a list of words so that the same group of words have a common substring, 
+and this common substring is also in the word lists, <br>
+e.g.<br> 
+["cow","cold","an","co","can"] →  [["can "," an "], [" cow ","cold ","co"]] <br>
+["can", "cow", "cold"] →  [["can"], ["cow"], ["cold"]] <br>
+["c", "ca", "can"] →  [["c", "ca", "can"]] <br>
+
 
