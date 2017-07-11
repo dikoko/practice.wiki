@@ -39,3 +39,17 @@ A = xyz  B = abcd  C = xabyczd  → True<br>
 A = bcc  B = bbca  C = bbcbcac → True<br>
 A = bcc  B = bbca  C = bbbbcac  → False<br>
 
+### 3-5. Longest Common Subsequence
+A subsequence of a string S, is a set of characters that appear in the string in left-to-right order, but not necessarily consecutively.  A string of length n can have 2^n subsequences (including the null sequence and the entire array.)
+Given two strings, write a function that returns the total number of characters in their Longest Common Subsequences (LCS). And print the LCS <br>
+e.g <br>
+ex1)<br>
+s1 = ABCD<br>
+s2 = AEBD<br>
+LCS = ABD / 3<br>
+ex2)<br>
+s1 = AAACCGTGAGTTATTCGTTCTAGAA<br>
+s2 = CACCCCTAAGGTACCTTTGGTTC<br>
+LCS = ACCTAGTATTGTTC / 14<br>
+
+
