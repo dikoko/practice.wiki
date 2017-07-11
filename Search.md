@@ -56,7 +56,7 @@ Design and analyze an efficient algorithm for finding k.<br>
 [1, 2, 3, 4, 5, 6, 7]  → 7<br>
 [7, 6, 5, 4, 3, 2, 1] → 1<br>
 
-4-6. Finding a Peak Point 2 - Monotonic Increasing Function
+### 4-6. Finding a Peak Point 2 - Monotonic Increasing Function
 Let us assume that the given array is sorted<br> 
 but starts with negative numbers and ends with positive numbers.<br>
 In this array, find the starting index of the positive numbers.<br>
