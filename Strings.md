@@ -52,4 +52,15 @@ s1 = AAACCGTGAGTTATTCGTTCTAGAA<br>
 s2 = CACCCCTAAGGTACCTTTGGTTC<br>
 LCS = ACCTAGTATTGTTC / 14<br>
 
+### 3-6. Generate Interleaving Strings
+Given two strings, print all the interleavings of the strings. <br>
+e.g.  AB,XY ⇒ ABXY, AXBY, AXYB, XABY, XAYB, XYAB
+
+
+### 3-7. String Permutation Tweak
+Given a string, find all possible combinations of the upper 
+and lower case of each Alphabet char, keep the none Alphabet char as it is.<br>
+example1 s = "ab", return: "Ab", "ab", "aB", "AB"<br>
+example2 s = "a1b", return: "A1b", "a1b", "a1B", "A1B"<br>
+
 
