@@ -77,5 +77,30 @@ e.g.<br>
 Write code to decode strings. <br>
 For example, String str = "3[a2[bd]g4[ef]h]", the output should be <br> "abdbdgefefefefhabdbdgefefefefhabdbdgefefefefh". 
 
+### 3-10. Generate by Swapping
+GIven a string "str" and pair of "N" swapping indices, generate a lexicographically largest string. Swapping indices can be reused any number times. <br>
+e.g. 1) <br>
+String = "abdc" <br>
+Indices: <br>
+(1,4) <br>
+(3,4) <br>
+Answer: <br>
+cdba, cbad, dbac,dbca <br>
+​you should print only "dbca" which is lexicographically largest.<br>
 
+
+### 3-11. Dictionary Words
+Given an input string and a dictionary of words, find out if the input string can be segmented into a space-separated sequence of dictionary words. <br>
+Ex: "bedbathandbeyond" would be "bed bath and beyond" which are all dictionary words.<br>
+
+
+
+### 3-12. Shortest Substring
+Given an input string "aabbccba", find the shortest substring from the alphabet "abc". <br>
+In the above example, there are these substrings "aabbc", "aabbcc", "ccba" and "cba". 
+However the shortest substring that contains all the characters in the alphabet is 
+"cba", so "cba" must be the output. <br>
+Output doesn’t need to maintain the ordering as in the alphabet. <br>
+e.g.:<br> 
+input = "abbcac", alphabet="abc" Output : shortest substring = "bca".
 
