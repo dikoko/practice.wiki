@@ -73,3 +73,9 @@ e.g.<br>
 ["c", "ca", "can"] →  [["c", "ca", "can"]]
 ```
 
+### 3-9 Character Decoding
+Write code to decode strings. <br>
+For example, String str = "3[a2[bd]g4[ef]h]", the output should be <br> "abdbdgefefefefhabdbdgefefefefhabdbdgefefefefh". 
+
+
+
