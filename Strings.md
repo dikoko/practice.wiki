@@ -67,8 +67,9 @@ example2 s = "a1b", return: "A1b", "a1b", "a1B", "A1B"<br>
 Group a list of words so that the same group of words have a common substring, 
 and this common substring is also in the word lists, <br>
 e.g.<br> 
-["cow","cold","an","co","can"] →  [["can "," an "], [" cow ","cold ","co"]] <br>
-["can", "cow", "cold"] →  [["can"], ["cow"], ["cold"]] <br>
-["c", "ca", "can"] →  [["c", "ca", "can"]] <br>
-
+```
+["cow","cold","an","co","can"] →  [["can "," an "], [" cow ","cold ","co"]]
+["can", "cow", "cold"] →  [["can"], ["cow"], ["cold"]]
+["c", "ca", "can"] →  [["c", "ca", "can"]]
+```
 
