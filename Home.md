@@ -10,4 +10,4 @@ The sources are mainly Python 3. I used Python because it is concise and makes m
 
 ### [Strings](https://github.com/dikoko/practice/wiki/Strings)
 
-### [Search] (https://github.com/dikoko/practice/wiki/Search)
+### [Search](https://github.com/dikoko/practice/wiki/Search)
