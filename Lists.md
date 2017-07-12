@@ -49,9 +49,24 @@ A    Z
 def flatten(head):
 
 class Node(object): 
-right; 
-down; 
-char a; 
+right 
+down 
+char a 
 ```
 Output should be <br>
 M->C->A->N->X->Z->T->Y->D-L>E
+
+### 5-9. Loop detection in the linked list
+Given a linked list, return the node where the cycle begins. <br>
+If there is no cycle, return null.<br>
+Try solving it using constant additional space.<br>
+```
+e.g.<br>
+Input : 
+                  ______
+                 |     |
+                 \/    |
+        1 -> 2 -> 3 -> 4
+```
+Return the node corresponding to node 3. 
+
