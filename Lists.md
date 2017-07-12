@@ -37,7 +37,7 @@ e.g.<br>
 Given a singly linked list: 1->2->3->4->5 <br>
 Change it to 1->5->2->4->3 using O(1) space
 
-### 5-8. Flatten List (138)
+### 5-8. Flatten List
 Given Nodes such as
 ```
 M → N → T → D → E
@@ -45,8 +45,7 @@ M → N → T → D → E
 C    X   Y    L
 |    |
 A    Z
-```
-```
+
 def flatten(head):
 
 class Node(object): 
