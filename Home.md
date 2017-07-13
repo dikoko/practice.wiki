@@ -4,6 +4,8 @@ Because I have not a little blank period as a software engineer, I'm going to re
 
 The sources are mainly Python 3. I used Python because it is concise and makes me concentrate on the algorithm itself. 
 
+Special thanks to @inboklee who reminds me of old college days and make me challenge a lot of difficult problems. 
+
 ### [Numeric Problems](https://github.com/dikoko/practice/wiki/Numeric-Problems)
 
 ### [Sequences](https://github.com/dikoko/practice/wiki/Sequences)
@@ -18,6 +20,6 @@ The sources are mainly Python 3. I used Python because it is concise and makes m
 
 ### [Graphs](https://github.com/dikoko/practice/wiki/Graphs)
 
-### [ETC](https://github.com/dikoko/practice/wiki/ETC)
+### [Etc](https://github.com/dikoko/practice/wiki/ETC)
 
 
