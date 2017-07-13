@@ -16,3 +16,6 @@ The sources are mainly Python 3. I used Python because it is concise and makes m
 
 ### [Trees](https://github.com/dikoko/practice/wiki/Trees)
 
+### [Graphs](https://github.com/dikoko/practice/wiki/Graphs)
+
+
