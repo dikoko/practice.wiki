@@ -74,7 +74,7 @@ e.g. Inorder sequence: ['D','B','E','A','F','C']
     B         C
    / \        /
  /     \    /
-D    E  F
+D       E  F
 ```
 
 ### 6-13. BST Preorder to Inorder
