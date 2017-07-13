@@ -14,3 +14,5 @@ The sources are mainly Python 3. I used Python because it is concise and makes m
 
 ### [Lists](https://github.com/dikoko/practice/wiki/Lists)
 
+### [Trees](https://github.com/dikoko/practice/wiki/Trees)
+
